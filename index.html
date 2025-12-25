@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>徐霞客 行迹图（时空-事件-情感）</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="" crossorigin="" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>徐霞客 — 时空·事件·情感 行迹图</h1>
+      <p class="note">点击地图上的点查看 时间 / 事件 / 情感（喜 怒 哀 乐 惧）。使用播放按钮观看动态行进。</p>
+    </header>
+
+    <div id="map"></div>
+
+    <div id="controls">
+      <div class="left">
+        <button id="play">播放 ▶</button>
+        <button id="pause">暂停 ❚❚</button>
+        <button id="prev">上一个 ◀</button>
+        <button id="next">下一个 ▶</button>
+      </div>
+      <div class="center">
+        <input id="slider" type="range" min="0" max="0" value="0">
+      </div>
+      <div class="right">
+        <div id="year">—</div>
+        <div id="place">—</div>
+      </div>
+    </div>
+
+    <footer>
+      <small>注：坐标为近似值，可根据需求调整。情感为基于事件的推断（可编辑）。</small>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
